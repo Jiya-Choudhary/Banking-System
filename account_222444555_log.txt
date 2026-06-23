@@ -1,0 +1,3 @@
+Deposited: 1200
+Deposited: 1000
+Withdrew: 50
